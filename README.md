@@ -28,5 +28,5 @@ I design for scale and security from day one, and I build for the world, not jus
 <img src="assets/strip-reverse.svg?v=1" alt="" width="100%">
 
 <!-- hills:start -->
-<img src="assets/hills.svg?v=1797418824" alt="Kigali · 13:00 · 22°C · drizzle" width="100%">
+<img src="assets/hills.svg?v=1797420625" alt="Kigali · 13:30 · 23°C · drizzle" width="100%">
 <!-- hills:end -->
